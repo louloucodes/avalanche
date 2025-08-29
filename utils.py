@@ -1,8 +1,5 @@
 from dotenv import load_dotenv
 import os
-import string
-
-
 
 def load_openai_key():
     """
@@ -14,3 +11,11 @@ def load_openai_key():
     """
     load_dotenv()
     return os.getenv("OPENAI_API_KEY")
+
+def get_readme_content():
+    """Reads and returns the content of the README.md file."""
+    try:
+        with open("README.MD", "r") as f:
+            return f.read()
+    except FileNotFoundError:
+        return "README.MD file not found. Please make sure the file is in the root directory."
