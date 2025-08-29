@@ -64,10 +64,11 @@ My assistant summed up what I learned from this project the following way. It mu
 ---
 
 ## 🚀 How to Run
+You can find the code for this app on GitHub: https://github.com/louloucodes/avalanche
 
 1.  **Clone the repository:**
     ```sh
-    git clone [URL_TO_YOUR_REPO]
+    git clone https://github.com/louloucodes/avalanche.git
     cd avalanche
     ```
 
@@ -85,7 +86,7 @@ My assistant summed up what I learned from this project the following way. It mu
 4.  **(Optional) Create an environment file:**
     Create a file named `.env` in the root directory and add your OpenAI API key to it:
     ```
-    OPENAI_API_KEY="sk-..."
+    OPENAI_API_KEY="{your key goes here}"
     ```
     The app will automatically load this key. Alternatively, you can paste the key directly into the app's sidebar.
 
