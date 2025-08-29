@@ -30,7 +30,7 @@ If you are loading your own data, reviews will be scored using OpenAI's GPT-4o-m
                         
 ## To get started:
 *   **Option 1 (No API Key):** Click "Load Sample Data" (below) to explore pre-analyzed reviews.
-*   **Option 2 (With API Key):** Enter your OpenAI API key in the sidebar, upload your own CSV file, select columns for analysis, and click "Validate Data" to analyze your reviews.
+*   **Option 2 (With API Key):** Clone the repo and serve the app from your local computer. Enter your OpenAI API key in the sidebar, upload your own CSV file, select columns for analysis, and click "Validate Data" to analyze your reviews.
 """)
 st.markdown("---") # Adds a horizontal line for separation
 
